@@ -35,7 +35,7 @@ spec:
       # - name: nginx-log
       #   emptyDir: {}
       containers:
-      - image: nginx/nginx-ingress:5.8.2
+      - image: docker.io/nginx/nginx-ingress:5.8.2
         imagePullPolicy: IfNotPresent
         name: nginx-ingress
         ports:
